@@ -8,8 +8,8 @@ require (
 	github.com/hashicorp/go-plugin v1.8.0
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/text v0.44.0
-	google.golang.org/grpc v1.85.0
+	golang.org/x/text v0.45.0
+	google.golang.org/grpc v1.86.0
 )
 
 require (
